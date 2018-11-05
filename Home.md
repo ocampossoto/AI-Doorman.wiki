@@ -1,4 +1,5 @@
 # AI-Doorman 
+[Source Code](https://github.com/ocampossoto/AI-Doorman/blob/master/source_code.py)
 AI Doorman is an artificial system which uses motion and camera sensors to provide an intelligent doorman guarding your home.
 The general concept for this system is as follows:
 Person at door
@@ -7,15 +8,15 @@ Person at door
 3. Notification with picture and timestamp 
 
 ## OUR APPROACH
-* Hardware
+###  Hardware
 1. Using a Raspberry Pi 3
 2. Motion sensors HC-SR501
 3. Raspberry Pi Camera
 4. Relay for Arduino
-* Software
+### Software
 1. Python
 
-HOW IT WORKS
+## HOW IT WORKS
 1. The motion sensor detects motion within it’s view.
 2. Relay is activated which is wired to the light switch.
 3. Camera is then activated and starts recording a video.
