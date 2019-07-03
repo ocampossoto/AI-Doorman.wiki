@@ -3,10 +3,10 @@
 
 AI Doorman is an artificial system which uses motion and camera sensors to provide an intelligent doorman guarding your home.
 The general concept for this system is as follows:
-Person at door
+Person approaches the door
 1. Motion sensor turns on light after detection
-2. Camera captures and face recognition
-3. Notification with picture and timestamp 
+2. Camera captures a picture
+3. Notification through email a with picture and timestamp 
 
 ## OUR APPROACH
 ###  Hardware
