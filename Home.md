@@ -6,7 +6,7 @@ The general concept for this system is as follows:
 Person approaches the door
 1. Motion sensor turns on light after detection
 2. Camera captures a picture
-3. Notification through email a with picture and timestamp 
+3. Notification through email with picture and timestamp 
 
 ## OUR APPROACH
 ###  Hardware
